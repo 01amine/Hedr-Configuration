@@ -1,0 +1,6 @@
+{
+  "_help": "Copy to space-logos.json. Folder -> logo. Value: an image path (absolute, ~/..., or relative to the folder), or \"none\" for the letter tile. The longest matching folder wins. The \"~\" entry applies to the home space only.",
+  "~/code/my-ios-app": "MyApp/Assets.xcassets/AppIcon.appiconset/icon.png",
+  "~/code/my-android-app": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+  "~/code/my-kmp-app": "iosApp/iosApp/Assets.xcassets/logo.imageset/Logo.svg"
+}

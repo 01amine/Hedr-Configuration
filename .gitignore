@@ -1,0 +1,38 @@
+# runtime / socket / ephemeral state
+*.sock
+telemetry/
+data/
+view.json
+window.json
+shared.json
+seen.json
+update-notes.json
+update-notes-media/
+frame/
+
+# app-managed, regenerated on update
+AGENTS.md
+herdr.d.ts
+gpui-kit.d.ts
+installed.json
+icons/
+
+# local backups (git history replaces them)
+backup-*/
+
+# misc
+.DS_Store
+node_modules/
+
+# caches / generated
+.cache.json
+layouts/.state/
+mods/herdr-sim-screen/*.jpg
+
+# personal: client project logos / folder mappings (see space-logos.example.json)
+space-logos.json
+space-logos/
+my-icons/
+
+# personal: meal tracker panel (needs a private bot API)
+mods/meals/

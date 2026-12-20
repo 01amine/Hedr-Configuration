@@ -1,0 +1,7 @@
+{
+  "place": "none",
+  "title": "ClickUp tasks",
+  "palette": [
+    { "title": "ClickUp: open board", "command": "tab.new", "args": { "name": "ClickUp", "mod": "clickup", "props": { "view": "tab" } }, "group": "View", "words": "tasks kanban list" }
+  ]
+}

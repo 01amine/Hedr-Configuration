@@ -1,0 +1,64 @@
+{
+  "place": "none",
+  "title": "Sheet tabs",
+  "cloned_from": {
+    "name": "sheet-tabs",
+    "version": "0.1.21"
+  },
+  "palette": [
+    {
+      "title": "Toggle File system panel",
+      "command": "logo-tabs.panel-files",
+      "group": "View",
+      "words": "show hide side"
+    },
+    {
+      "title": "Toggle Accounts panel",
+      "command": "logo-tabs.panel-ccswap",
+      "group": "View",
+      "words": "show hide usage ccswap claude codex"
+    },
+    {
+      "title": "Toggle Tasks panel",
+      "command": "logo-tabs.panel-clickup",
+      "group": "View",
+      "words": "show hide clickup todo"
+    },
+    {
+      "title": "ClickUp: new task",
+      "command": "logo-tabs.clickup-new",
+      "group": "View",
+      "words": "create add todo"
+    },
+    {
+      "title": "Toggle Simulator pane (right)",
+      "command": "logo-tabs.sim-right",
+      "group": "View",
+      "words": "mobile emulator phone ios android"
+    },
+    {
+      "title": "Toggle Simulator pane (bottom)",
+      "command": "logo-tabs.sim-down",
+      "group": "View",
+      "words": "mobile emulator phone ios android"
+    },
+    {
+      "title": "Toggle Simulator side panel",
+      "command": "logo-tabs.panel-sim",
+      "group": "View",
+      "words": "mobile emulator phone ios android"
+    },
+    {
+      "title": "Toggle second Simulator pane",
+      "command": "logo-tabs.sim-second",
+      "group": "View",
+      "words": "mobile emulator phone two devices"
+    },
+    {
+      "title": "Shut down all simulators and emulators",
+      "command": "logo-tabs.sim-shutdown",
+      "group": "View",
+      "words": "stop kill memory ios android"
+    }
+  ]
+}
