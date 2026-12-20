@@ -5,9 +5,10 @@ It turns Herdr into a small mobile IDE: your terminals and AI coding agents on o
 a **live iOS Simulator / Android Emulator pane** next to them, a file explorer with a code editor,
 git status, open pull requests and a task list in the sidebar.
 
-![Layout preview](layouts/herdr-code-glass.png)
+![Herdr for mobile engineers: an AI agent in the terminal, an iPhone simulator and an Android emulator side by side, the file explorer and the ClickUp tasks panel on the right](layouts/herdr-code-glass.png)
 
-> The preview shows demo data. It still includes a "Nutrition" panel that is *not* part of this repo.
+*One window, the whole mobile loop: a coding agent in the terminal (left), the iOS Simulator and Android Emulator
+running side by side (middle), the project's files and git state plus your ClickUp tasks (right). Demo project and demo tasks.*
 
 ## What you get
 

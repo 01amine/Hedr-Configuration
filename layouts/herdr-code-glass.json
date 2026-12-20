@@ -382,6 +382,22 @@
                         "weight": 2.017057418823242
                       },
                       "min": 120,
+                      "background": "background",
+                      "radius": 11
+                    },
+                    {
+                      "id": "p-clickup",
+                      "type": "block",
+                      "content": {
+                        "mod": "clickup",
+                        "props": {
+                          "bare": true
+                        }
+                      },
+                      "size": {
+                        "weight": 0.6880383491516113
+                      },
+                      "min": 120,
                       "hidden": true,
                       "background": "background",
                       "radius": 11
@@ -396,26 +412,10 @@
                         }
                       },
                       "size": {
-                        "weight": 0.6880383491516113
-                      },
-                      "min": 120,
-                      "hidden": true,
-                      "background": "background",
-                      "radius": 11
-                    },
-                    {
-                      "id": "p-clickup",
-                      "type": "block",
-                      "content": {
-                        "mod": "clickup",
-                        "props": {
-                          "bare": true
-                        }
-                      },
-                      "size": {
                         "weight": 1.2000000476837158
                       },
                       "min": 120,
+                      "hidden": true,
                       "background": "background",
                       "radius": 11
                     },

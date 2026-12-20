@@ -36,3 +36,4 @@ my-icons/
 
 # personal: meal tracker panel (needs a private bot API)
 mods/meals/
+.demo

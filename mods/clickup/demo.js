@@ -10,11 +10,11 @@ export function createDemoApi(now = Date.now()) {
     url: "https://app.clickup.com",
   });
   const tasks = new Map([
-    task("demo1", "Fix call re-entry after a dropped network", 1, 1, -2, "l1", "## Steps\n\n1. Join a group call\n2. Turn Wi-Fi off and on\n\nThe tile stays **frozen**."),
-    task("demo2", "Relay redesign: iOS attachment sheet", 1, 2, 2, "l1", "Match the Android sheet."),
-    task("demo3", "MLS key package replenishment", 0, 3, null, "l2"),
-    task("demo4", "Forward sheet: tinted card for picked rows", 2, 3, 0, "l1"),
-    task("demo5", "Release notes 1.6.5", 3, 4, -1, "l2"),
+    task("demo1", "Fix checkout crash after a dropped network", 1, 1, -2, "l1", "## Steps\n\n1. Start a checkout\n2. Turn Wi-Fi off and on\n\nThe pay button stays **frozen**."),
+    task("demo2", "Orders: partial refund sheet (iOS)", 1, 2, 2, "l1", "Match the Android sheet."),
+    task("demo3", "Push token refresh on app update", 0, 3, null, "l2"),
+    task("demo4", "Order list: selected row style", 2, 3, 0, "l1"),
+    task("demo5", "Release notes 2.4.0", 3, 4, -1, "l2"),
   ].map((t) => [t.id, t]));
   const comments = [{ id: "c1", text: "Seen again on a Pixel 8.", user: "Sam", date: now - DAY }];
   const apply = (t, f) => {
