@@ -203,7 +203,7 @@ Left out on purpose: custom fields, subtask editing, Docs, goals, deleting tasks
 | Question | Assumed |
 |---|---|
 | Which workspace, and all lists or some? | all lists in one workspace |
-| Do Borto tasks already live in ClickUp with a GitHub integration? | yes to the first, unknown to the second |
+| Do Project tasks already live in ClickUp with a GitHub integration? | yes to the first, unknown to the second |
 | Board in a full tab, or a wide side panel? | full tab |
 | Start work: worktree by default? | no, a checkbox |
 | Show tasks I created but am not assigned to? | no |
